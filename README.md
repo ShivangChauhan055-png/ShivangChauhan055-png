@@ -113,8 +113,8 @@ Competitive Programmer | Full Stack Developer | Open Source Contributor
 
 &nbsp;&nbsp;&nbsp;&nbsp;
 
-<a href="https://www.codechef.com/users/shivang011" target="_blank">
-<img src="https://img.shields.io/badge/CodeChef-shivang011-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+<a href="https://www.hackerrank.com/profile/shivangchauhan01" target="_blank">
+  <img src="https://img.shields.io/badge/HackerRank-shivangchauhan01-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank profile of shivangchauhan01" />
 </a>
 
 </div>
